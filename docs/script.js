@@ -14,21 +14,27 @@ const updateTimer = () => {
 }
 
 const startTimer = () => {
-    if(!timer) {
-        timer = setInterval(() => {
-            time--;
+    if (timer !== null || time <= 0) return;
+
+    timer = setInterval(() =>  {
+        if (time <= 1) {
+            clearInterval(timer)
+            timer = null;
+            time = 0;
             updateTimer();
-            if(time ===0) {
-                timer = null;
-                alert("Woohoo! You did it!")
-            }
-        }, 1000);
-    }
+            alert("Woohoo! You did it!");
+            return;
+        }
+        time --;
+        updateTimer();
+    },1000);
 }
 
 const stopTimer = () => {
-    clearInterval(timer);
-    timer = null;
+    if (time !== null) {
+        clearInterval(timer);
+        timer = null;
+    }
 }
 
 const resetTimer = () => {
@@ -52,5 +58,9 @@ startButt.addEventListener('click',startTimer)
 stopButt.addEventListener('click',stopTimer)
 resetButt.addEventListener('click',resetTimer)
 closeButt.addEventListener('click', () => {
-    window.electronAPI.closeWindow();
+    if (window.electronAPI) {
+        window.electronAPI.closeWindow();
+    } else {
+        alert("Thanks for testing my app :D")
+    }
 });
