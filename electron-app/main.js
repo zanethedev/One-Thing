@@ -6,6 +6,7 @@ function createWindow() {
     height: 385,
     
     resizable: true,
+    minWidth: 230,
     maxWidth: 330,
     maxHeight: 385,
 
@@ -13,8 +14,6 @@ function createWindow() {
     fullscreenable: false,
     frame: false,
     alwaysOnTop: true, 
-
-    backgroundColor: "#FFF8F0",
 
     transparent: false,
     webPreferences: {
