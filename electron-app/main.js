@@ -6,7 +6,7 @@ function createWindow() {
     height: 385,
     
     resizable: true,
-    minWidth: 230,
+    minWidth: 240,
     maxWidth: 330,
     maxHeight: 385,
 

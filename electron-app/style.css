@@ -82,14 +82,21 @@ header h1 {
     display: flex;
     justify-content: center;
     gap: 10px;
+    margin-top: 10px;
 }
 
 
 .duration-butt {
     padding: 5px 15px;
-    border: 1px;
     border-radius: 10px;
+    background: #eae9e9;
     font-size: 15px;
+    font-family: inherit;
+    transition: 0.2s ease;
+}
+
+.duration-butt.hover {
+    transform: translateY(-2px);
 }
 
 .duration-butt.active {
@@ -107,7 +114,7 @@ header h1 {
     flex: 1;
     padding: 13px;
     border-radius: 5px;
-    background: white;
+    background: linear-gradient(#fff,#dddddd);
     font-weight: bold;
     font-family: inherit;
 }
