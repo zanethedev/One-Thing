@@ -9,6 +9,10 @@ body {
   font-family: 'Times New Roman', Times, serif;
   color: #383838;
 
+  border: 6px solid #989898;
+  border-radius: 5px;
+
+
   user-select: none;
   -webkit-app-region: drag;
 }
@@ -93,6 +97,7 @@ header h1 {
     font-size: 15px;
     font-family: inherit;
     transition: 0.2s ease;
+    font-family: monospace;
 }
 
 .duration-butt.hover {
@@ -115,12 +120,23 @@ header h1 {
     padding: 13px;
     border-radius: 5px;
     background: linear-gradient(#fff,#dddddd);
-    font-weight: bold;
+    color: #989898;
+    font-family: inherit;
+     font-size: 20px;
+}
+
+.stop-butt {
+    padding: 13px;
+    border-radius: 5px;
+    background: linear-gradient(#fff,#dddddd);
+    padding-right: 17px;
+    color: #989898;
     font-family: inherit;
 }
 
 .reset-butt {
-    padding: 2px 10px;
+    padding: 2px 7px;
+    padding-left: 10px;
     border-radius: 5px;
     background: linear-gradient(#fff,#dddddd);
     font-family: inherit;

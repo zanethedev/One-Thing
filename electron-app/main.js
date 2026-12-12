@@ -3,12 +3,12 @@ const { app, BrowserWindow } = require("electron");
 function createWindow() {
   const win = new BrowserWindow({
     width: 280,
-    height: 385,
+    height: 405,
     
     resizable: true,
     minWidth: 240,
     maxWidth: 330,
-    maxHeight: 385,
+    maxHeight: 405,
 
     maximizable: false,
     fullscreenable: false,
