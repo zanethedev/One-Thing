@@ -14,12 +14,16 @@ const updateTimer = () => {
 }
 
 const startTimer = () => {
-    if(!timer) {
+    if(!timer && timer > 0) {
         timer = setInterval(() => {
             time--;
             updateTimer();
-            if(time ===0) {
+
+            if(time <= 0) {
+                clearInterval(timer);
                 timer = null;
+                time = 0;
+                updateTimer()
                 alert("Woohoo! You did it!")
             }
         }, 1000);
