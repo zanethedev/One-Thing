@@ -14,25 +14,27 @@ const updateTimer = () => {
 }
 
 const startTimer = () => {
-    if(!timer && timer > 0) {
-        timer = setInterval(() => {
-            time--;
-            updateTimer();
+    if (timer !== null || time <= 0) return;
 
-            if(time <= 0) {
-                clearInterval(timer);
-                timer = null;
-                time = 0;
-                updateTimer()
-                alert("Woohoo! You did it!")
-            }
-        }, 1000);
-    }
+    timer = setInterval(() =>  {
+        if (time <= 1) {
+            clearInterval(timer)
+            timer = null;
+            time = 0;
+            updateTimer();
+            alert("Woohoo! You did it!");
+            return;
+        }
+        time --;
+        updateTimer();
+    },1000);
 }
 
 const stopTimer = () => {
-    clearInterval(timer);
-    timer = null;
+    if (time !== null) {
+        clearInterval(timer);
+        timer = null;
+    }
 }
 
 const resetTimer = () => {
