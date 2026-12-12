@@ -6,3 +6,8 @@
 One thing is a widget made to help keep you more on task in a incredibly simple way! Just type **ONE THING** you need to get done, and it stays on top of your windows as a constant reminder!
 
 It also has a **5min, 25min and 60min** timer for when you want to focus on your work!
+
+<br>
+
+## The **GITHUB PAGES** is a testable version of the app's functions, but when it is downloaded, the app should look like this:
+<img width="620" height="644" alt="Screenshot 2026-12-12 at 12 43 36 PM" src="https://github.com/user-attachments/assets/c65cb09e-c4b0-4489-8faa-98b7b3a43400" />
