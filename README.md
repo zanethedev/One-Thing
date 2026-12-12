@@ -9,5 +9,17 @@ It also has a **5min, 25min and 60min** timer for when you want to focus on your
 
 <br>
 
-## The **GITHUB PAGES** is a testable version of the app's functions, but when it is downloaded, the app should look like this:
+# How to Run It:
+## 1. Github Pages is a testable version of the app's functions. It will not show up as a widget. 
+Access through: 
+
+<br>
+
+## 2. Download (MacOS ONLY)
+Open Releases Section in Repository
+Download the dmg
+Open the downloaded dmg and drag to applications
+Launch One Thing!
+
+#### The downloaded widget will look like this:
 <img width="620" height="644" alt="Screenshot 2026-12-12 at 12 43 36 PM" src="https://github.com/user-attachments/assets/c65cb09e-c4b0-4489-8faa-98b7b3a43400" />
