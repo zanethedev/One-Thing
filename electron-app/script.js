@@ -1,70 +1,56 @@
-//cd electron-app
-//npm run start
-
-//timer variables
-let selectedTime = 25;
-let remaningTime = selectedTime*60;
-let timerInterval = null;
-let isRunning = false;
-
-//html stufffff
-const timerDisplay = document.getElementById("timerDisplay")
+const display = document.getElementById("timerDisplay")
 const startButt = document.getElementById("startButt")
+const stopButt = document.getElementById("stopButt")
 const resetButt = document.getElementById("resetButt")
-const durationButtons = document.querySelectorAll(".duration-butt")
-const taskInput = document.getElementById("taskInput")
+const closeButt = document.getElementById("closeButt")
 
-function updateScreen() {
-    let minutes = Math.floor(remaningTime/60);
-    let secounds = removeEventListener % 60
+let timer = null;
+let time = 25*60 //25 minutes
 
-    let formattedMinutes = String(minutes).padStart(2,"0")
-    let formattedSecounds = String(secounds).padStart(2,"0")
-
-    timerDisplay.textContent = `${formattedMinutes}:${formattedSecounds}`
+const updateTimer = () => {
+    let minutes = Math.floor(time/60);
+    let secounds = time % 60;
+    display.textContent = `${minutes.toString().padStart(2,"0")}:${secounds.toString().padStart(2,"0")}`;
 }
 
-updateScreen();
-
-function startClock() {
-    if (isRunning) {
-        return;
-    }
-
-    isRunning = true;
-    startButt.textContent = "PAUSE"
-
-    let endTime = Date.now() + remainingTime*1000;
-
-    timerInterval = setInterval(() => {
-        remainingTime = Math.max(0,Math.ceil((endTime-Date.now())/1000)
-        );
-
-        updateScreen();
-
-        if (remainingTime <= 0) {
-            clearInterval(timerInterval);
-            timerInterval = null;
-            isRunning = false;
-
-            startButt.textContent = "LOCK IN!";
-            alert("TIME'S DONE!")
-        }
-    },259);
-    
-}
-
-startButt.addEventListener("click",()=> {
-    if (isRunning) {
-        clearInterval(timerInterval);
-        timerInterval = null;
-
-        isRunning = false;
-        startButt.textContent = "RESUME";
-    } else {
-        if (remaningTime > 0) {
-            startTimer();
+const startTimer = () => {
+    if(!timer) {
+        timer = setInterval(() => {
+            time--;
+            updateTimer();
+            if(time ===0) {
+                timer = null;
+                alert("Woohoo! You did it!")
             }
-        }
-    });
+        }, 1000);
+    }
+}
 
+const stopTimer = () => {
+    clearInterval(timer);
+    timer = null;
+}
+
+const resetTimer = () => {
+    stopTimer();
+    time = 25*60;
+    updateTimer();
+}
+
+const durationButtons = document.querySelectorAll(".duration-butt")
+
+durationButtons.forEach((button) => {
+    button.addEventListener('click',() => {
+        stopTimer();
+        time = Number(button.dataset.time)*60
+        updateTimer();
+    });
+});
+
+
+startButt.addEventListener('click',startTimer)
+stopButt.addEventListener('click',stopTimer)
+resetButt.addEventListener('click',resetTimer)
+closeButt.addEventListener('click', () => {
+    window.electronAPI.closeWindow();
+});

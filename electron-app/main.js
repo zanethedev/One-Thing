@@ -1,4 +1,5 @@
-const { app, BrowserWindow } = require("electron");
+const { app, BrowserWindow, ipcMain } = require("electron");
+const path = require("path");
 
 function createWindow() {
   const win = new BrowserWindow({
@@ -17,6 +18,7 @@ function createWindow() {
 
     transparent: false,
     webPreferences: {
+      preload: path.join(__dirname,"preload.js"),
       nodeIntegration: false,
       contextIsolation: true
     }
@@ -24,6 +26,10 @@ function createWindow() {
 
   win.loadFile("index.html");
 }
+
+ipcMain.on("close-window", (event) => {
+  app.quit();
+});
 
 app.whenReady().then(createWindow);
 
