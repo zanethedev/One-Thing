@@ -14,6 +14,7 @@
     "appId": "com.onething.timer",
     "productName": "One Thing",
     "mac": {
+      "icon": "build/OTIcon.icns",
       "target": "dmg"
     }
   }

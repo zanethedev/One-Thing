@@ -1,0 +1,56 @@
+const display = document.getElementById("timerDisplay")
+const startButt = document.getElementById("startButt")
+const stopButt = document.getElementById("stopButt")
+const resetButt = document.getElementById("resetButt")
+const closeButt = document.getElementById("closeButt")
+
+let timer = null;
+let time = 25*60 //25 minutes
+
+const updateTimer = () => {
+    let minutes = Math.floor(time/60);
+    let secounds = time % 60;
+    display.textContent = `${minutes.toString().padStart(2,"0")}:${secounds.toString().padStart(2,"0")}`;
+}
+
+const startTimer = () => {
+    if(!timer) {
+        timer = setInterval(() => {
+            time--;
+            updateTimer();
+            if(time ===0) {
+                timer = null;
+                alert("Woohoo! You did it!")
+            }
+        }, 1000);
+    }
+}
+
+const stopTimer = () => {
+    clearInterval(timer);
+    timer = null;
+}
+
+const resetTimer = () => {
+    stopTimer();
+    time = 25*60;
+    updateTimer();
+}
+
+const durationButtons = document.querySelectorAll(".duration-butt")
+
+durationButtons.forEach((button) => {
+    button.addEventListener('click',() => {
+        stopTimer();
+        time = Number(button.dataset.time)*60
+        updateTimer();
+    });
+});
+
+
+startButt.addEventListener('click',startTimer)
+stopButt.addEventListener('click',stopTimer)
+resetButt.addEventListener('click',resetTimer)
+closeButt.addEventListener('click', () => {
+    window.electronAPI.closeWindow();
+});

@@ -52,5 +52,9 @@ startButt.addEventListener('click',startTimer)
 stopButt.addEventListener('click',stopTimer)
 resetButt.addEventListener('click',resetTimer)
 closeButt.addEventListener('click', () => {
-    window.electronAPI.closeWindow();
+    if (window.electronAPI) {
+        window.electronAPI.closeWindow();
+    } else {
+        alert("Thanks for testing my app :D")
+    }
 });

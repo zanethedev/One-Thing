@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>One Thing</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!--Basic Title-->
+    <header>
+        <h1>one thing ☝️</h1>
+        <button class="close-butt" id="closeButt"> X </button>
+    </header>
+
+    <!--Task Input-->
+    <section class="tasks">
+        <input type="text"
+        id="taskInput"
+        placeholder="goal loading...">
+    </section>
+
+    <!--Timer-->
+    <section class="timer">
+        <div class ="timer-display" id="timerDisplay">
+            25:00
+        </div>
+    </section>
+
+    <!--Time Selection-->
+    <section class="duration">
+        <button class="duration-butt" data-time="5">5m</button>
+        <button class="duration-butt" data-time="25">25m</button>
+        <button class="duration-butt" data-time="60">60m</button>
+    </section>
+
+    <!--Time Controls-->
+    <section class="controls">
+        <button class="start-butt" id="startButt">
+            ▶
+        </button>
+        <button class="stop-butt" id="stopButt">
+            ▐▐ 
+        </button>
+        <button class="reset-butt" id="resetButt">
+        ⟳
+        </button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
