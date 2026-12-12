@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(#fff,#b4b4b4);
+  font-family: 'Times New Roman', Times, serif;
+  color: #383838;
+
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: normal;
+    color: #444;
+    margin: 0;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+}
+
+.close-butt {
+     font-family: inherit;
+     font-size: 15px;
+     color: #989898;
+
+     background: linear-gradient(#fff,#dddddd);
+
+     padding: 5px 8px;
+     border: 1.5px solid #989898;
+     border-radius: 5px;
+
+     flex-shrink: 0;
+     margin-left: auto;
+}
+
+.tasks input {
+    width: 100%;
+    padding: 10px;
+
+    font-family: inherit;
+    font-size: 22px;
+
+    border-radius: 5px;
+    background: white;
+
+    outline: aquamarine;
+    
+}
+
+.timer {
+    text-align: center;
+    margin: 15px 0 20px;
+    padding: 20px 10px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1.5px solid #989898;
+}
+
+.timer-display {
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: -2px;
+    font-family: monospace;
+}
+
+.duration {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.duration-butt {
+    padding: 5px 15px;
+    border: 1px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.duration-butt.active {
+    background: white;
+    color: black;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.start-butt {
+    flex: 1;
+    padding: 13px;
+    border-radius: 5px;
+    background: white;
+    font-weight: bold;
+}
+
+.reset-butt {
+    padding: 10px 15px;
+    border-radius: 5px;
+    background: white;
+    font-weight: bold;
+    color: #989898;
+}
+
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
