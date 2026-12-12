@@ -16,10 +16,10 @@ Access through: https://zanethedev.github.io/One-Thing/
 <br>
 
 ## 2. Download (MacOS ONLY)
-Open Releases Section in Repository
-Download the dmg
-Open the downloaded dmg and drag to applications
-Launch One Thing!
+1. Open Releases Section in Repository
+2. Download the dmg
+3. Open the downloaded dmg and drag to applications
+4. Launch One Thing!
 
 #### The downloaded widget will look like this:
 <img width="620" height="644" alt="Screenshot 2026-12-12 at 12 43 36 PM" src="https://github.com/user-attachments/assets/c65cb09e-c4b0-4489-8faa-98b7b3a43400" />
