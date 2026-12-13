@@ -13,7 +13,7 @@ It also has a **5min, 25min and 60min** timer for when you want to focus on your
 ## 1. Github Pages is a testable version of the app's functions. It will not show up as a widget. 
 Access through: https://zanethedev.github.io/One-Thing/
 
-*(note: The pages have an issue where after the timer ends it goes into the negatives, and you can't pause the timer. To fix this, just refresh the tab. This isn't an issue at all with the downloaded version and I haven't found a way to fix it on the pages as of 12/12/26)*
+*(note: The Github Pages website has an issue where after the timer ends the timer goes into the negatives, and you can't pause it even after you reset it. To fix this, just refresh the tab. This isn't an issue at all with the downloaded version and I haven't found a way to fix it on the website as of 12/12/26)*
 
 <br>
 
