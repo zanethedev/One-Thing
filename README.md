@@ -3,7 +3,7 @@
 ***
 
 # What's One Thing?
-One thing is a widget made to help keep you more on task in a incredibly simple way! Just type **ONE THING** you need to get done, and it stays on top of your windows as a constant reminder!
+One thing is a widget made to help keep you more on task in a incredibly simple way! Just type **ONE THING** you need to get done, and it stays on top of your windows/tabs as a constant reminder!
 
 It also has a **5min, 25min and 60min** timer for when you want to focus on your work!
 
